@@ -22,3 +22,8 @@ dependencies = [
 dev = [
     "ipykernel>=7.3.0",
 ]
+
+[tool.uv.workspace]
+members = [
+    "llm-zoomcamp-hw5",
+]
